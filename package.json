@@ -1,0 +1,46 @@
+{
+	"name": "express_pnpm_starter",
+	"version": "0.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"dev": "tsx --watch ./src/index.ts",
+		"start": "node ./dist/index.js",
+		"build": "ts-node ./src/scripts/build.ts",
+		"lint": "biome lint .",
+		"test": "vitest --run",
+		"test:ui": "vitest --ui"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"packageManager": "pnpm@10.24.0",
+	"dependencies": {
+		"cookie-parser": "^1.4.7",
+		"cors": "^2.8.5",
+		"dayjs": "^1.11.19",
+		"dotenv": "^17.2.3",
+		"express": "^5.2.1",
+		"helmet": "^8.1.0",
+		"jet-env": "^1.1.6",
+		"jet-paths": "^2.0.1",
+		"jet-validators": "^2.0.11",
+		"superjson": "^2.2.6"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.3.10",
+		"@types/body-parser": "^1.19.6",
+		"@types/cookie-parser": "^1.4.10",
+		"@types/cors": "^2.8.19",
+		"@types/express": "^5.0.6",
+		"@types/fs-extra": "^11.0.4",
+		"@types/node": "^25.0.3",
+		"@vitest/ui": "^4.0.16",
+		"fs-extra": "^11.3.3",
+		"supertest": "^7.1.4",
+		"ts-node": "^10.9.2",
+		"tsx": "^4.21.0",
+		"typescript": "^5.9.3",
+		"vitest": "^4.0.16"
+	}
+}
